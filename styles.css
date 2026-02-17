@@ -25,11 +25,20 @@ body {
 }
 
 #board > div {
-   border: 1px solid LightSkyBlue;
-   text-align: center;
-   background-color: white;
-   border: 2px solid #333;
+   background-color: #f0f8ff;
+   border: 3px solid #2c3e50;
+   border-radius: 8px;
    display: flex;
    align-items: center;
    justify-content: center;
+   font-weight: bold;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#board > div:hover {
+   background-color: #e1f5ff;
+   transform: scale(1.05);
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
