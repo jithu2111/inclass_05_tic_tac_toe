@@ -14,12 +14,22 @@ body {
 #board {
    font: 85px arial, sans-serif;
    margin: 3px;
-   
-   /* Your solution goes here */      
+
+   /* Your solution goes here */
+   display: grid;
+   grid-template-columns: repeat(3, 100px);
+   grid-template-rows: repeat(3, 100px);
+   gap: 10px;
+   justify-content: center;
 
 }
 
 #board > div {
    border: 1px solid LightSkyBlue;
    text-align: center;
+   background-color: white;
+   border: 2px solid #333;
+   display: flex;
+   align-items: center;
+   justify-content: center;
 }
